@@ -1,10 +1,7 @@
 #EXTM3U x-tvg-url="https://epg.zsdc.eu.org/t.xml.gz"
 #EXTINF:-1 tvg-id="湖南卫视" tvg-name="湖南卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/湖南卫视4K.png" group-title="4K频道" catchup="default" catchup-source="http://124.232.231.172:8089/000000002000/201500000219/index.m3u8?starttime=${(b)yyyyMMdd|UTC}T${(b)HHmmss|UTC}&endtime=${(e)yyyyMMdd|UTC}T${(e)HHmmss|UTC}",湖南卫视4K3
 rtp://239.76.253.62:9000?fcc=124.232.149.47:15970
-rtp://239.76.253.224:9000?fcc=124.232.149.47:15970
-rtp://239.76.253.214:9000?fcc=124.232.149.47:15970
 rtp://239.76.253.100:9000?fcc=124.232.149.47:15970
-rtp://239.76.254.136:9000?fcc=124.232.149.47:15970
 #EXTINF:-1 tvg-id="江苏卫视" tvg-name="江苏卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/江苏卫视4K.png" group-title="4K频道" catchup="default" catchup-source="http://124.232.231.172:8089/000000002000/201500000664/index.m3u8?starttime=${(b)yyyyMMdd|UTC}T${(b)HHmmss|UTC}&endtime=${(e)yyyyMMdd|UTC}T${(e)HHmmss|UTC}",江苏卫视4K
 rtp://239.76.254.216:9000?fcc=124.232.149.47:15970
 rtp://239.76.254.218:9000?fcc=124.232.149.47:15970
@@ -24,7 +21,6 @@ rtp://239.76.254.234:9000?fcc=124.232.149.47:15970
 rtp://239.76.254.228:9000?fcc=124.232.149.47:15970
 rtp://239.76.254.230:9000?fcc=124.232.149.47:15970
 #EXTINF:-1 tvg-id="广东卫视" tvg-name="广东卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/广东卫视4K.png" group-title="4K频道" catchup="default" catchup-source="http://124.232.231.172:8089/000000002000/201500000658/index.m3u8?starttime=${(b)yyyyMMdd|UTC}T${(b)HHmmss|UTC}&endtime=${(e)yyyyMMdd|UTC}T${(e)HHmmss|UTC}",广东卫视4K
-rtp://239.76.254.138:9000?fcc=124.232.149.47:15970
 rtp://239.76.254.139:9000?fcc=124.232.149.47:15970
 #EXTINF:-1 tvg-id="深圳卫视" tvg-name="深圳卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/深圳卫视4K.png" group-title="4K频道" catchup="default" catchup-source="http://124.232.231.172:8089/000000002000/201500000656/index.m3u8?starttime=${(b)yyyyMMdd|UTC}T${(b)HHmmss|UTC}&endtime=${(e)yyyyMMdd|UTC}T${(e)HHmmss|UTC}",深圳卫视4K
 rtp://239.76.254.137:9000?fcc=124.232.149.47:15970
