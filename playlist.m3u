@@ -1,4 +1,4 @@
-#EXTM3U x-tvg-url="https://epg.zsdc.eu.org/t.xml.gz"
+#EXTM3U x-tvg-url="https://gitee.com/taksssss/tv/raw/main/epg/112114.xml.gz"
 #EXTINF:-1 tvg-id="湖南卫视" tvg-name="湖南卫视" tvg-logo="https://raw.githubusercontent.com/taksssss/tv/refs/heads/main/icon/湖南卫视4K.png" group-title="4K频道" catchup="default" catchup-source="http://124.232.231.172:8089/000000002000/201500000219/index.m3u8?starttime=${(b)yyyyMMdd|UTC}T${(b)HHmmss|UTC}&endtime=${(e)yyyyMMdd|UTC}T${(e)HHmmss|UTC}",湖南卫视4K3
 rtp://239.76.253.62:9000?fcc=124.232.149.47:15970
 rtp://239.76.253.100:9000?fcc=124.232.149.47:15970
